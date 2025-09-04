@@ -1,0 +1,245 @@
+.customer-management-page {
+  display: flex;
+  height: 100vh;
+  background: url('/src/assets/items-list-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.customer-management-container {
+  margin-left: 250px; 
+  padding: 30px 40px;
+  width: calc(100% - 250px);
+  backdrop-filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.6); 
+  border-radius: 16px;
+  overflow-y: auto;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.btn-add-customer {
+  padding: 10px 24px;
+  font-size: 16px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-add-customer:hover {
+  background-color: #3e8e41;
+}
+
+.search-input {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  width: 260px;
+  background-color: #f4f4f4;
+  color: #000;
+}
+
+.customer-table-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  padding: 20px;
+  overflow-x: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customer-table th,
+.customer-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.customer-table th {
+  background-color: rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+}
+
+.customer-table tr:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #ccc;
+  font-style: italic;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-edit {
+  background-color: #2196f3;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background-color: #1976d2;
+}
+
+.btn-delete {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background-color: #d32f2f;
+}
+
+
+
+
+
+
+.custom-modal-top .modal-dialog {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 10px; 
+  z-index: 1050; 
+}
+
+.custom-modal-top .modal-content {
+  border-radius: 0.5rem;
+  background-color: white;
+  width: 400px; 
+}
+
+.custom-modal-top .modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  background-color: #14181b;
+  color: white;
+  text-align: center;
+}
+
+
+
+.custom-modal-top .modal-body {
+  padding: 20px;
+}
+
+.custom-modal-top .modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+
+
+
+.custom-modal-top .modal-footer .btn {
+  padding: 10px 20px;
+  border-radius:20px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+
+
+
+.custom-modal-top .modal-content button {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+
+.custom-modal-top .modal-dialog {
+  max-width: 500px; 
+  margin: 50px auto; 
+}
+
+
+
+.custom-modal-top .modal-title {
+  margin-left: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+
+.custom-modal-top .modal-body {
+  padding: 20px;
+}
+
+.custom-modal-top .form-group {
+  margin-bottom: 15px;
+}
+
+.custom-modal-top .form-control {
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.close-modal-icon{
+  margin-right: 5px;
+  font-size: 30px;
+  color: #ffcc00;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
